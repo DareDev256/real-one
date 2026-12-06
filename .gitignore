@@ -8,3 +8,4 @@ __pycache__/
 .venv-align/
 .DS_Store
 web/dist/
+docs/media/*.mp4
