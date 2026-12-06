@@ -1,0 +1,56 @@
+{
+ "scroll_1920": [
+  1080,
+  1080,
+  1920,
+  1920
+ ],
+ "edits": {
+  "fx": [
+   {
+    "track": "his hands",
+    "at_s": 32.817,
+    "effect": "fire",
+    "seconds": 1.4,
+    "intensity": 1,
+    "word": "heat",
+    "section": 2
+   }
+  ],
+  "cards": [
+   {
+    "line": 10,
+    "place": "world",
+    "text": "Typed the prompt, it made the art"
+   }
+  ],
+  "said": "made in the Real One editor"
+ },
+ "command": "python -m realone render \\\n  --clip footage/own/take_t3.mov --song footage/song_b/real_one.wav \\\n  --sections footage/song_b/sections.txt --section '#2' \\\n  --stage tracked --camera-m 0.8 --word-times footage/song_b/words_mms.json \\\n  --from-treatment treatment.json \\\n  --hits --moments --look clean --final --particles embers \\\n  --edits edits.json",
+ "scroll_after_1920": [
+  1080,
+  1080
+ ],
+ "errors_1920": [],
+ "scroll_1440": [
+  900,
+  900,
+  1440,
+  1440
+ ],
+ "errors_1440": [],
+ "scroll_1280": [
+  800,
+  800,
+  1280,
+  1280
+ ],
+ "errors_1280": [],
+ "scroll_390": [
+  844,
+  844,
+  390,
+  390
+ ],
+ "errors_390": []
+}
